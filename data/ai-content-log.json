@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "2026-12-07-how-chinese-zodiac-animals-influence-kinship",
+      "slug": "how-chinese-zodiac-animals-influence-kinship",
+      "title": "How Chinese Zodiac Animals Influence Kinship",
+      "excerpt": "The Chinese zodiac is a fundamental part of Chinese culture, influencing various aspects of life, including kinship and relationships. In this article, we will explore how the different zodiac animals shape kinship and provide insights into their characteristics and compatibility.",
+      "category": "Chinese Zodiac",
+      "primaryKeyword": "Chinese Zodiac Animals",
+      "funnelKey": "zodiac",
+      "funnelUrl": "https://chinesefortunetools.com/chinese-zodiac/",
+      "published": "2026-12-07",
+      "wordCount": 892,
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
       "id": "2026-10-12-chinese-zodiac-elements",
       "slug": "chinese-zodiac-elements",
       "title": "Chinese Zodiac Elements: Understanding Their Influence on Personality and Destiny",
