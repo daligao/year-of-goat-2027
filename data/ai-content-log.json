@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "2026-12-14-feng-shui-for-home-decor",
+      "slug": "feng-shui-for-home-decor",
+      "title": "Feng Shui for Home Decor: A Guide to Harmonious Living",
+      "excerpt": "Feng Shui is an ancient Chinese philosophy that seeks to balance and harmonize the energies in a given space. In this article, we will explore the basics of Feng Shui and how to apply its principles to your home decor",
+      "category": "Feng Shui",
+      "primaryKeyword": "Feng Shui home decor",
+      "funnelKey": "feng-shui",
+      "funnelUrl": "https://chinesefortunetools.com/feng-shui/",
+      "published": "2026-12-14",
+      "wordCount": 919,
+      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    {
       "id": "2026-12-07-how-chinese-zodiac-animals-influence-kinship",
       "slug": "how-chinese-zodiac-animals-influence-kinship",
       "title": "How Chinese Zodiac Animals Influence Kinship",
